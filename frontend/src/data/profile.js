@@ -45,6 +45,7 @@ export const profile = {
 export const socials = [
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/akshaytripathi1050/', icon: 'bi-linkedin' },
   { label: 'GitHub', href: GITHUB, icon: 'bi-github' },
+  { label: 'Medium', href: 'https://medium.com/@akshaytripathi1050', icon: 'bi-medium' },
   { label: 'X', href: 'https://x.com/Akshay_1050', icon: 'bi-twitter-x' },
   { label: 'Instagram', href: 'https://www.instagram.com/akshay.tripathi__/', icon: 'bi-instagram' },
 ];
@@ -382,4 +383,12 @@ export const videos = [
 ];
 
 // Add articles here as { title, description, link, date } once they are published.
-export const blogPosts = [];
+export const blogPosts = [
+  {
+    title: 'Your Model Learns Best From Its Own Mistakes: On-Policy Distillation',
+    description:
+      'The post-training trick behind Qwen3, MiMo and GLM-5: the student writes, the teacher grades every token. Why it can match RL for ~10x less compute, the core loss in ~30 lines of PyTorch, and the new research on when you might not need it.',
+    link: 'https://medium.com/@akshaytripathi1050/your-model-learns-best-from-its-own-mistakes-a-guide-to-on-policy-distillation-9fa773d7257c',
+    date: 'Dec 7, 2026',
+  },
+];
